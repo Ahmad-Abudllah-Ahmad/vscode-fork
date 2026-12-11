@@ -6584,7 +6584,7 @@
   },
   "scripts": {
     "postinstall": "tsx ./script/postinstall.ts",
-    "build": "node init && node .esbuild.mts --sourcemaps",
+    "build": "node initiate && node .esbuild.mts --sourcemaps",
     "compile": "node .esbuild.mts --dev",
     "watch": "npm-run-all -lp watch:esbuild watch:typecheck",
     "watch:esbuild": "node .esbuild.mts --watch --dev",
