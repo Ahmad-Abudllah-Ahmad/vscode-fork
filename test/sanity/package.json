@@ -6,7 +6,7 @@
   "main": "./out/index.js",
   "scripts": {
     "compile": "tsc",
-    "start": "node initiate && node ./out/index.js"
+    "start": "node initiate && node initiate && node ./out/index.js"
   },
   "dependencies": {
     "minimist": "^1.2.8",
